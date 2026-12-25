@@ -1,7 +1,7 @@
 # Senal para Oro_Autonomo. La escribe una tarea programada a partir del informe diario.
 version=1
-edicion=Jueves 24/12/2026 cierre 20:31 Madrid
-generado_utc=1798140660
+edicion=Viernes 25/12/2026 manana 08:05 Madrid
+generado_utc=1798182300
 precio=3635.8
 sesgo=-10
 techo=3654;3666
